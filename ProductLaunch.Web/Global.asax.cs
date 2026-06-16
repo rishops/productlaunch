@@ -2,7 +2,8 @@
 using ProductLaunch.Model.Initializers;
 using System;
 using System.Data.Entity;
-using System.Web;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
 using System.Web.Optimization;
 using System.Web.Routing;
 
